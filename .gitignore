@@ -1,0 +1,39 @@
+
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Model weights and deployment artifacts
+*.pt
+*.onnx
+*.engine
+*.plan
+
+# Training outputs
+runs/
+failures/
+
+# Dataset files
+data/*
+!data/.gitkeep
+
+# Model directory contents
+models/*
+!models/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
